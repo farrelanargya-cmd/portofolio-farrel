@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Farrel Anargya Nayottama</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #e6c6b4;
+            margin: 0;
+            padding: 40px 20px;
+            color: #333;
+            text-align: center;
+        }
+        header h1 {
+            color: #291414;
+            font-size: 3rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        header h2 { color: #000; font-size: 1.5rem; margin-bottom: 15px; }
+        .description { max-width: 800px; margin: 0 auto 40px auto; line-height: 1.6; }
+        .portfolio-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #dbab8e;
+            border-radius: 12px;
+            width: 280px;
+            padding: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: left;
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .image-box {
+            width: 100%;
+            height: 350px;
+            background-color: #c1a490;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-text { font-size: 0.85rem; line-height: 1.5; color: #000; }
+        @media (max-width: 600px) { .card { width: 100%; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PORTOFOLIO</h1>
+        <h2>Farrel Anargya Nayottama | NIM 25.06.54.0005</h2>
+        <p class="description">Kumpulan karya desain komunikasi visual yang dikerjakan menggunakan Adobe Photoshop.</p>
+    </header>
+
+    <div class="portfolio-container">
+        <!-- Kartu 1 -->
+        <div class="card">
+            <div class="image-box">
+                <img src="POSTER%20FILM%20(1).jpg" alt="The Night Traveler">
+            </div>
+            <p class="card-text"><strong>The Night Traveler:</strong> Eksplorasi kontras visual antara harapan (alam) dan realitas urban yang misterius.</p>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="card">
+            <div class="image-box">
+                <img src="farrel%20(2)%20(2).jpg" alt="Nipis Madu">
+            </div>
+            <p class="card-text"><strong>Nipis Madu:</strong> Manipulasi produk dengan efek splash untuk menonjolkan kesegaran alami.</p>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="card">
+            <div class="image-box">
+                <img src="farrel-1%20(1).jpg" alt="Semarang Heritage">
+            </div>
+            <p class="card-text"><strong>Semarang Heritage:</strong> Konsep surealis "Pulau Terapung" yang melambangkan toleransi budaya di Semarang.</p>
+        </div>
+    </div>
+
+</body>
+</html>
